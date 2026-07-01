@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="pinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#be123c" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Grid/Lens lines -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="4" />
+  <circle cx="256" cy="256" r="140" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+  
+  <!-- Camera Shutter Base -->
+  <circle cx="256" cy="256" r="100" fill="#0f172a" stroke="#ffffff" stroke-width="12" />
+  
+  <!-- Camera Lens Reflection -->
+  <path d="M 210 210 A 65 65 0 0 1 302 210" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" />
+  
+  <!-- Location Pin Overlay -->
+  <g transform="translate(256, 175) scale(0.9)">
+    <path d="M 0,0 C -25,-25 -40,-45 -40,-70 A 40,40 0 0,1 40,-70 C 40,-45 25,-25 0,0 Z" fill="url(#pinGrad)" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.3))" />
+    <circle cx="0" cy="-70" r="15" fill="#ffffff" />
+  </g>
+
+  <!-- Digital Clock / Timestamp Symbol inside shutter -->
+  <g transform="translate(256, 290)">
+    <rect x="-65" y="-18" width="130" height="36" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="4" />
+    <!-- Clock Hands -->
+    <circle cx="-40" cy="0" r="8" fill="none" stroke="#22c55e" stroke-width="2.5" />
+    <path d="M -40 0 L -40 -4 M -40 0 L -36 0" stroke="#22c55e" stroke-width="2" stroke-linecap="round" />
+    <!-- Text -->
+    <text x="5" y="6" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="16" font-weight="bold">12:00</text>
+  </g>
+</svg>

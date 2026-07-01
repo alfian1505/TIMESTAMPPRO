@@ -1,0 +1,23 @@
+{
+  "name": "Timestamp Pro - Professional Camera & Location Overlay",
+  "short_name": "Timestamp Pro",
+  "description": "Ambil foto dengan tanda air waktu, alamat GPS presisi tinggi, logo perusahaan, dan catatan pekerjaan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "72x72 96x96 128x128 144x144 152x152 192x192 384x384 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
